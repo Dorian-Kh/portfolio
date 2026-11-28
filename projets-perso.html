@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Projets perso — Dorian</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="assets/logo-dk.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav-inner">
+    <a href="index.html" class="logo"><img src="assets/logo-dk.png" alt="">DORIAN</a>
+    <nav aria-label="Catégories du portfolio">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="projets-universitaires.html">Projets universitaire</a></li>
+        <li><a href="projets-perso.html" aria-current="page">Projets perso</a></li>
+        <li><a href="galerie.html">Galerie</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="theme-control">
+      <button class="theme-picker-toggle" id="theme-picker-toggle" type="button" aria-expanded="false" aria-controls="theme-options"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M20.2 15.6A8.5 8.5 0 0 1 8.4 3.8a8.6 8.6 0 1 0 11.8 11.8Z"/></svg>Thème</button>
+      <div class="theme-options" id="theme-options" hidden>
+        <button class="theme-option" id="theme-dark" type="button" aria-pressed="true">Thème sombre</button>
+        <button class="theme-note" type="button" disabled>Tout autre thème est une anomalie matricielle</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="wrap">
+      <p class="page-kicker">Portfolio / Créations personnelles</p>
+      <h1 id="page-title">Projets perso<span class="hero-period">.</span></h1>
+      <p class="page-kicker">Des idées et expérimentations menées en dehors des projets universitaires.</p>
+      <div class="page-rule" aria-hidden="true"></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="projects-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="projects-title">Projets</h2>
+        <p class="sub">Créations personnelles</p>
+      </div>
+      <div class="empty-card">
+        <span class="project-index">01</span>
+        <h3>Les projets seront bientôt ajoutés</h3>
+        <p>Cette page est prête à accueillir tes projets personnels, avec leurs visuels, descriptions et outils utilisés.</p>
+        <span class="status">Page à compléter</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap contact-inner">
+      <div>
+        <p class="category-kicker">On en parle ?</p>
+        <h2 id="contact-title">Contact</h2>
+        <p>Un projet, une question ou une envie de collaboration ? N'hésitez pas à me contacter.</p>
+      </div>
+      <div class="contact-links">
+        <div class="contact-item">
+          <span>Par e-mail</span>
+          <span>dorian@khireddine.net</span>
+        </div>
+        <div class="contact-item">
+          <span>Par téléphone</span>
+          <span>07 86 88 75 83</span>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap" style="display:flex;justify-content:space-between;width:100%;">
+    <span class="footer-brand"><img src="assets/logo-dk.png" alt="">Dorian — MMI © <span id="year"></span></span>
+    <span>Fait avec soin</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

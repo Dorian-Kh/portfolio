@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dorian — Portfolio MMI</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" type="image/png" href="assets/logo-dk.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="wrap nav-inner">
+    <a href="index.html" class="logo"><img src="assets/logo-dk.png" alt="">DORIAN</a>
+    <nav aria-label="Catégories du portfolio">
+      <ul>
+        <li><a href="index.html" aria-current="page">Accueil</a></li>
+        <li><a href="projets-universitaires.html">Projets universitaire</a></li>
+        <li><a href="projets-perso.html">Projets perso</a></li>
+        <li><a href="galerie.html">Galerie</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="theme-control">
+      <button class="theme-picker-toggle" id="theme-picker-toggle" type="button" aria-expanded="false" aria-controls="theme-options"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill="currentColor" d="M20.2 15.6A8.5 8.5 0 0 1 8.4 3.8a8.6 8.6 0 1 0 11.8 11.8Z"/></svg>Thème</button>
+      <div class="theme-options" id="theme-options" hidden>
+        <button class="theme-option" id="theme-dark" type="button" aria-pressed="true">Thème sombre</button>
+        <button class="theme-note" type="button" disabled>Tout autre thème est une anomalie matricielle</button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-inner">
+      <figure class="hero-portrait">
+        <img src="assets/dorian-profile.jpg" alt="Portrait de Dorian dans une lumière bleue et orange" fetchpriority="high">
+        <img src="./assets/facecam-red.jpg" alt="" aria-hidden="true">
+      </figure>
+      <div class="hero-copy">
+        <p class="hero-top">Dorian, étudiant en MMI</p>
+        <h1 id="hero-title">Portfolio<span class="hero-period">.</span></h1>
+        <p class="hero-description">Des idées transformées en images, en lumière et en mouvement.</p>
+        <div class="hero-actions">
+          <a class="btn btn-secondary" href="assets/cv-dorian-khireddine.pdf" target="_blank" rel="noopener">Télécharger mon CV</a>
+        </div>
+      </div>
+      <div class="hero-caption">
+        <span>Image · lumière · mouvement</span>
+        <span>Portfolio créatif / MMI</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="category-section" aria-label="Catégories du portfolio">
+    <div class="wrap">
+      <p class="category-kicker">Explorer par format</p>
+      <div class="category-grid">
+        <a class="clap-card" id="videos" href="projets-universitaires.html" style="--card-accent:#B9473B">
+          <div class="clap-lid" aria-hidden="true"></div>
+          <div class="clap-card-head">
+            <span>Scène 01 · Prise 01</span>
+            <span class="clap-rec">REC <i></i></span>
+          </div>
+          <h2>Projets universitaire</h2>
+          <div class="clap-card-foot"><span>Image / mouvement</span><span>24 FPS</span></div>
+        </a>
+        <a class="clap-card" id="photos" href="projets-perso.html" style="--card-accent:#D2B16D">
+          <div class="clap-lid" aria-hidden="true"></div>
+          <div class="clap-card-head">
+            <span>Scène 02 · Prise 01</span>
+            <span class="clap-rec">REC <i></i></span>
+          </div>
+          <h2>Projets perso</h2>
+          <div class="clap-card-foot"><span>Lumière / instant</span><span>ISO 100</span></div>
+        </a>
+        <a class="clap-card" id="designs" href="galerie.html" style="--card-accent:#83A59B">
+          <div class="clap-lid" aria-hidden="true"></div>
+          <div class="clap-card-head">
+            <span>Scène 03 · Prise 01</span>
+            <span class="clap-rec">REC <i></i></span>
+          </div>
+          <h2>Galerie</h2>
+          <div class="clap-card-foot"><span>Forme / composition</span><span>CMYK</span></div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="wrap contact-inner">
+      <div>
+        <p class="category-kicker">On en parle ?</p>
+        <h2 id="contact-title">Contact</h2>
+        <p>Un projet, une question ou une envie de collaboration ? N'hésitez pas à me contacter.</p>
+      </div>
+      <div class="contact-links">
+        <div class="contact-item">
+          <span>Par e-mail</span>
+          <span>dorian@khireddine.net</span>
+        </div>
+        <div class="contact-item">
+          <span>Par téléphone</span>
+          <span>07 86 88 75 83</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="vote-section" aria-labelledby="vote-title">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="vote-title">Aimez-vous mon portfolio&nbsp;?</h2>
+        <p class="sub">Votre avis m'intéresse.</p>
+      </div>
+      <div class="vote-actions">
+        <button class="vote-button vote-yes" id="vote-yes" type="button">Oui !</button>
+        <button class="vote-button vote-no" id="vote-no" type="button">
+          <span class="vote-no-label">Non</span>
+          <span class="explosion-piece piece-1" aria-hidden="true"></span>
+          <span class="explosion-piece piece-2" aria-hidden="true"></span>
+          <span class="explosion-piece piece-3" aria-hidden="true"></span>
+          <span class="explosion-piece piece-4" aria-hidden="true"></span>
+          <span class="explosion-piece piece-5" aria-hidden="true"></span>
+          <span class="explosion-piece piece-6" aria-hidden="true"></span>
+          <span class="explosion-piece piece-7" aria-hidden="true"></span>
+          <span class="explosion-piece piece-8" aria-hidden="true"></span>
+        </button>
+      </div>
+      <p class="vote-response" id="vote-response" aria-live="polite"></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap" style="display:flex;justify-content:space-between;width:100%;">
+    <span class="footer-brand"><img src="assets/logo-dk.png" alt="">Dorian — MMI © <span id="year"></span></span>
+    <span>Fait avec soin</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
