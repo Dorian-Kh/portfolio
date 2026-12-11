@@ -55,6 +55,15 @@ document.addEventListener('DOMContentLoaded', () => {
           ? galleryTemplate.content.cloneNode(true)
           : null;
         const hasGallery = Boolean(projectDialogGallery && galleryContent?.querySelector('img'));
+        if (projectDialogMedia) {
+          const projectStatus = card.dataset.projectStatus;
+          projectDialogMedia.classList.toggle('has-project-status', Boolean(projectStatus));
+          if (projectStatus) {
+            projectDialogMedia.setAttribute('data-project-status', projectStatus);
+          } else {
+            projectDialogMedia.removeAttribute('data-project-status');
+          }
+        }
         projectDialogTitle.textContent = card.dataset.projectTitle || '';
         projectDialogDescription.textContent = card.dataset.projectDescription || '';
         if (projectDialogGallery) {
@@ -105,6 +114,8 @@ document.addEventListener('DOMContentLoaded', () => {
         projectDialogGallery.hidden = true;
       }
       projectDialogMedia?.classList.remove('has-gallery');
+      projectDialogMedia?.classList.remove('has-project-status');
+      projectDialogMedia?.removeAttribute('data-project-status');
       projectDialog.classList.remove('has-project-gallery');
     });
   }
