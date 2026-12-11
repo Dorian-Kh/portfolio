@@ -23,17 +23,48 @@ document.addEventListener('DOMContentLoaded', () => {
   const galleryLightbox = document.querySelector('.gallery-lightbox');
   const galleryLightboxImage = galleryLightbox?.querySelector('img');
   const galleryLightboxClose = galleryLightbox?.querySelector('.gallery-lightbox-close');
-  if (galleryGrid && galleryLightbox instanceof HTMLDialogElement && galleryLightboxImage && galleryLightboxClose) {
+  const galleryLightboxPrevious = galleryLightbox?.querySelector('.gallery-lightbox-prev');
+  const galleryLightboxNext = galleryLightbox?.querySelector('.gallery-lightbox-next');
+  if (
+    galleryGrid
+    && galleryLightbox instanceof HTMLDialogElement
+    && galleryLightboxImage
+    && galleryLightboxClose
+    && galleryLightboxPrevious
+    && galleryLightboxNext
+  ) {
+    const galleryImageButtons = Array.from(galleryGrid.querySelectorAll('.gallery-image-button'));
+    let activeGalleryIndex = 0;
+    const showGalleryImage = index => {
+      if (!galleryImageButtons.length) return;
+      const targetIndex = (index + galleryImageButtons.length) % galleryImageButtons.length;
+      const image = galleryImageButtons[targetIndex].querySelector('img');
+      if (!image) return;
+      activeGalleryIndex = targetIndex;
+      galleryLightboxImage.src = image.currentSrc || image.src;
+      galleryLightboxImage.alt = image.alt;
+    };
+
     galleryGrid.addEventListener('click', event => {
       if (!(event.target instanceof Element)) return;
       const button = event.target.closest('.gallery-image-button');
-      const image = button?.querySelector('img');
-      if (!image) return;
-      galleryLightboxImage.src = image.src;
-      galleryLightboxImage.alt = image.alt;
+      const imageIndex = galleryImageButtons.indexOf(button);
+      if (imageIndex < 0) return;
+      showGalleryImage(imageIndex);
       galleryLightbox.showModal();
     });
     galleryLightboxClose.addEventListener('click', () => galleryLightbox.close());
+    galleryLightboxPrevious.addEventListener('click', () => showGalleryImage(activeGalleryIndex - 1));
+    galleryLightboxNext.addEventListener('click', () => showGalleryImage(activeGalleryIndex + 1));
+    galleryLightbox.addEventListener('keydown', event => {
+      if (event.key === 'ArrowLeft') {
+        event.preventDefault();
+        showGalleryImage(activeGalleryIndex - 1);
+      } else if (event.key === 'ArrowRight') {
+        event.preventDefault();
+        showGalleryImage(activeGalleryIndex + 1);
+      }
+    });
     galleryLightbox.addEventListener('click', event => {
       if (event.target === galleryLightbox) galleryLightbox.close();
     });
