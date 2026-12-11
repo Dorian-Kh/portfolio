@@ -36,9 +36,7 @@
 <main>
   <section class="page-hero">
     <div class="wrap">
-      <p class="page-kicker">Portfolio / MMI</p>
       <h1 id="page-title">Projets universitaire<span class="hero-period">.</span></h1>
-      <p class="page-kicker">Des travaux réalisés dans le cadre de mes études en MMI.</p>
       <div class="page-rule" aria-hidden="true"></div>
     </div>
   </section>
@@ -48,33 +46,38 @@
       <div class="section-head">
         <h2 id="year-three-title">3ème année</h2>
       </div>
-      <div class="project-carousel" data-project-carousel role="region" aria-label="Projets de troisième année" aria-roledescription="carrousel">
-        <div class="project-carousel-track">
-          <article class="project project-carousel-slide" role="group" aria-roledescription="diapositive">
-            <span class="project-index">01</span>
-            <figure class="project-visual">
-              <img src="assets/magazine-resident-evil.png" alt="Couverture d'un magazine Resident Evil, avec le titre rouge et un portrait sombre">
-            </figure>
-            <div class="project-body">
-              <h3>Magazine Resident Evil</h3>
-            </div>
-          </article>
-          <article class="project project-carousel-slide" role="group" aria-roledescription="diapositive">
-            <span class="project-index">02</span>
-            <figure class="project-visual">
-              <img src="assets/ville-qui-revait-en-lumiere.jpg" alt="Façade de l'Hôtel de France éclairée de lumières colorées à la tombée de la nuit">
-            </figure>
-            <div class="project-body">
-              <h3>La ville qui rêvait en lumière</h3>
-            </div>
-          </article>
-        </div>
-        <div class="project-carousel-controls" hidden>
-          <button class="carousel-arrow" type="button" data-carousel-prev aria-label="Projet précédent">←</button>
-          <div class="carousel-indicators" data-carousel-indicators></div>
-          <button class="carousel-arrow" type="button" data-carousel-next aria-label="Projet suivant">→</button>
-        </div>
+      <div class="project-grid" aria-label="Projets de troisième année">
+        <button class="project-card" type="button" data-project-title="La ville qui rêvait en lumière" data-project-description="En équipe de 3, nous avons créé un parcours fictif de différents bâtiments dans le centre historique d'Angoulême. Le but était de montrer l'oppression durant l'occupation allemande pendant la Seconde Guerre mondiale." data-project-gallery="projection-batiments-gallery" aria-label="Découvrir le projet : La ville qui rêvait en lumière">
+          <img src="assets/ville-qui-revait-en-lumiere.jpg" alt="Façade de l'Hôtel de France éclairée de lumières colorées à la tombée de la nuit">
+          <span>La ville qui rêvait en lumière</span>
+        </button>
       </div>
+      <template id="projection-batiments-gallery">
+        <figure class="project-dialog-gallery-item">
+          <img src="assets/projection-batiments/hotel-de-ville.jpg" alt="Projection lumineuse sur l’hôtel de ville d’Angoulême" loading="lazy">
+          <figcaption>Hôtel de ville d’Angoulême</figcaption>
+        </figure>
+        <figure class="project-dialog-gallery-item">
+          <img src="assets/projection-batiments/hotel-mercure.jpg" alt="Projection colorée sur l’hôtel Mercure d’Angoulême" loading="lazy">
+          <figcaption>Hôtel Mercure</figcaption>
+        </figure>
+        <figure class="project-dialog-gallery-item">
+          <img src="assets/projection-batiments/theatre-angouleme.png" alt="Projection lumineuse sur le théâtre d’Angoulême" loading="lazy">
+          <figcaption>Théâtre d’Angoulême</figcaption>
+        </figure>
+        <figure class="project-dialog-gallery-item">
+          <img src="assets/projection-batiments/palais-de-justice.jpg" alt="Projection lumineuse sur le palais de justice d’Angoulême" loading="lazy">
+          <figcaption>Palais de justice d’Angoulême</figcaption>
+        </figure>
+        <figure class="project-dialog-gallery-item">
+          <img src="assets/projection-batiments/cathedrale-saint-pierre.jpg" alt="Projection lumineuse sur la cathédrale Saint-Pierre d’Angoulême" loading="lazy">
+          <figcaption>Cathédrale Saint-Pierre</figcaption>
+        </figure>
+        <figure class="project-dialog-gallery-item">
+          <img src="assets/projection-batiments/conservatoire.jpg" alt="Projection lumineuse sur le conservatoire d’Angoulême" loading="lazy">
+          <figcaption>Conservatoire d’Angoulême</figcaption>
+        </figure>
+      </template>
     </div>
   </section>
 
@@ -83,60 +86,42 @@
       <div class="section-head">
         <h2 id="year-two-title">2ème année</h2>
       </div>
-      <div class="project-carousel" data-project-carousel role="region" aria-label="Projets de deuxième année" aria-roledescription="carrousel">
-        <div class="project-carousel-track">
-          <article class="project project-carousel-slide" role="group" aria-roledescription="diapositive">
-            <span class="project-index">01</span>
-            <figure class="project-visual">
-              <img src="assets/cartes-memori.png" alt="Couverture du projet « Cartes Mémori », avec le nom de Dorian Khireddine">
-            </figure>
-            <div class="project-body">
-              <h3>Cartes Mémori</h3>
-            </div>
-          </article>
-          <article class="project project-carousel-slide" role="group" aria-roledescription="diapositive">
-            <span class="project-index">02</span>
-            <figure class="project-visual">
-              <img src="assets/site-olive-oil.png" alt="Olivier dans un verger, avec le logo blanc Olive Oil au premier plan">
-            </figure>
-            <div class="project-body">
-              <h3>Site Olive Oil</h3>
-            </div>
-          </article>
-          <article class="project project-carousel-slide" role="group" aria-roledescription="diapositive">
-            <span class="project-index">03</span>
-            <figure class="project-visual">
-              <img src="assets/animation-paysage.png" alt="Illustration d'un paysage égyptien avec des pyramides, un soleil et le texte « Travel to Egypt »">
-            </figure>
-            <div class="project-body">
-              <h3>Animation de paysage</h3>
-            </div>
-          </article>
-          <article class="project project-carousel-slide" role="group" aria-roledescription="diapositive">
-            <span class="project-index">04</span>
-            <figure class="project-visual">
-              <img src="assets/quand-la-terre-prend-leau.png" alt="Affiche d'information intitulée « Quand la Terre prend l'eau », au sujet de la protection des océans">
-            </figure>
-            <div class="project-body">
-              <h3>Quand la Terre prend l'eau</h3>
-            </div>
-          </article>
-          <article class="project project-carousel-slide" role="group" aria-roledescription="diapositive">
-            <span class="project-index">05</span>
-            <figure class="project-visual">
-              <img src="assets/application-musee-limoges.png" alt="Logo des Musées de Limoges, Beaux-Arts">
-            </figure>
-            <div class="project-body">
-              <h3>Application de visite - Musée des beaux arts de Limoges</h3>
-            </div>
-          </article>
-        </div>
-        <div class="project-carousel-controls" hidden>
-          <button class="carousel-arrow" type="button" data-carousel-prev aria-label="Projet précédent">←</button>
-          <div class="carousel-indicators" data-carousel-indicators></div>
-          <button class="carousel-arrow" type="button" data-carousel-next aria-label="Projet suivant">→</button>
-        </div>
+      <div class="project-grid" aria-label="Projets de deuxième année">
+        <button class="project-card" type="button" data-project-title="Cartes Mémori" data-project-description="Création graphique pour le projet Cartes Mémori. Projet en cours — détails à venir." aria-label="Découvrir le projet : Cartes Mémori">
+          <img src="assets/cartes-memori.png" alt="Couverture du projet « Cartes Mémori », avec le nom de Dorian Khireddine">
+          <span>Cartes Mémori</span>
+        </button>
+        <button class="project-card" type="button" data-project-title="Site Olive Oil" data-project-description="Prototypage d'un site one page sur le thème de l'huile d'olive." data-project-url="https://www.figma.com/proto/YfT0xkl01YLYq50qxonzLZ/DORIAN-KHIREDDINE---Olive-Oil?node-id=2221-200" data-project-link-label="Ouvrir le prototype Figma" aria-label="Découvrir le projet : Site Olive Oil">
+          <img src="assets/site-olive-oil.png" alt="Olivier dans un verger, avec le logo blanc Olive Oil au premier plan">
+          <span>Site Olive Oil</span>
+        </button>
+        <button class="project-card" type="button" data-project-title="Animation de paysage" data-project-description="Animation d’un paysage égyptien illustré, avec ses pyramides et son soleil." data-project-video-id="WP5FA_najSI" data-project-url="https://youtube.com/shorts/WP5FA_najSI?feature=share" data-project-link-label="Voir le motion design sur YouTube" aria-label="Découvrir le projet : Animation de paysage">
+          <img src="assets/animation-paysage.png" alt="Illustration d'un paysage égyptien avec des pyramides, un soleil et le texte « Travel to Egypt »">
+          <span>Animation de paysage</span>
+        </button>
+        <button class="project-card" type="button" data-project-title="Quand la Terre prend l'eau" data-project-description="Réalisation d'une affiche sur Indesign sur le thème de la protection de l'environnement et des océans." data-project-gallery="quand-la-terre-prend-leau-gallery" aria-label="Découvrir le projet : Quand la Terre prend l'eau">
+          <img src="assets/quand-la-terre-prend-leau.png" alt="Affiche d'information intitulée « Quand la Terre prend l'eau », au sujet de la protection des océans">
+          <span>Quand la Terre prend l'eau</span>
+        </button>
+        <button class="project-card" type="button" data-project-title="Application de visite — Musée des beaux-arts de Limoges" data-project-description="Projet d’application de visite pour le musée des Beaux-Arts de Limoges. Projet en cours — détails à venir." aria-label="Découvrir le projet : Application de visite du Musée des beaux-arts de Limoges">
+          <img src="assets/application-musee-limoges.png" alt="Logo des Musées de Limoges, Beaux-Arts">
+          <span>Application de visite — Musée des beaux-arts de Limoges</span>
+        </button>
       </div>
+      <template id="quand-la-terre-prend-leau-gallery">
+        <div class="project-dialog-gallery-inline">
+          <figure class="project-dialog-gallery-item project-dialog-gallery-item--image-only">
+            <button type="button" class="gallery-image-button">
+              <img src="assets/quand-la-terre-prend-leau.png" alt="Miniature du projet « Quand la Terre prend l'eau »" loading="lazy">
+            </button>
+          </figure>
+          <figure class="project-dialog-gallery-item project-dialog-gallery-item--image-only">
+            <button type="button" class="gallery-image-button">
+              <img src="assets/quand-la-terre-prend-leau-infographie.png" alt="Infographie illustrée sur l’importance de l’eau, la montée des eaux et leurs conséquences" loading="lazy">
+            </button>
+          </figure>
+        </div>
+      </template>
     </div>
   </section>
 
@@ -145,50 +130,46 @@
       <div class="section-head">
         <h2 id="year-one-title">1ère année</h2>
       </div>
-      <div class="project-carousel" data-project-carousel role="region" aria-label="Projets de première année" aria-roledescription="carrousel">
-        <div class="project-carousel-track">
-          <article class="project project-carousel-slide" role="group" aria-roledescription="diapositive">
-            <span class="project-index">01</span>
-            <figure class="project-visual">
-              <img src="assets/application-ergos.png" alt="Illustration stylisée du Parthénon d'Athènes sur fond turquoise et bleu">
-            </figure>
-            <div class="project-body">
-              <h3>Application - Ergos</h3>
-              <p>Illustration d'Athènes réalisée pour l'application Ergos.</p>
-            </div>
-          </article>
-          <article class="project project-carousel-slide" role="group" aria-roledescription="diapositive">
-            <span class="project-index">02</span>
-            <figure class="project-visual">
-              <img src="assets/une-soudaine-presence.png" alt="Portrait en noir et blanc d'un homme dans un espace intérieur">
-            </figure>
-            <div class="project-body">
-              <h3>Une soudaine présence</h3>
-            </div>
-          </article>
-          <article class="project project-carousel-slide" role="group" aria-roledescription="diapositive">
-            <span class="project-index">03</span>
-            <figure class="project-visual">
-              <img src="assets/stop-motion-waitrose.png" alt="Composition en stop motion avec des fruits autour du nom Waitrose formé de lettres découpées">
-            </figure>
-            <div class="project-body">
-              <h3>Stop motion - Waitrose</h3>
-            </div>
-          </article>
-        </div>
-        <div class="project-carousel-controls" hidden>
-          <button class="carousel-arrow" type="button" data-carousel-prev aria-label="Projet précédent">←</button>
-          <div class="carousel-indicators" data-carousel-indicators></div>
-          <button class="carousel-arrow" type="button" data-carousel-next aria-label="Projet suivant">→</button>
-        </div>
+      <div class="project-grid" aria-label="Projets de première année">
+        <button class="project-card" type="button" data-project-title="Application — Ergos" data-project-description="Illustration d’Athènes réalisée pour l’application Ergos. Projet en cours — détails à venir." aria-label="Découvrir le projet : Application Ergos">
+          <img src="assets/application-ergos.png" alt="Illustration stylisée du Parthénon d'Athènes sur fond turquoise et bleu">
+          <span>Application — Ergos</span>
+        </button>
+        <button class="project-card" type="button" data-project-title="Une soudaine présence" data-project-description="Réalisation en équipe d'une courte vidéo d'un personnage observé par une présence inconnue..." data-project-video-id="INycqQwkLiY" data-project-url="https://youtu.be/INycqQwkLiY?si=8k9YnnUfDBAeIj4C" aria-label="Découvrir le projet : Une soudaine présence">
+          <img src="assets/une-soudaine-presence.png" alt="Portrait en noir et blanc d'un homme dans un espace intérieur">
+          <span>Une soudaine présence</span>
+        </button>
+        <button class="project-card" type="button" data-project-title="Stop motion — Waitrose" data-project-description="Réalisation d'un projet fictif en stop motion de fruits pour la chaine de magasin Waitrose pour sensibiliser contre le gaspillage allimentaire." data-project-video-id="H4BPfgFGSfE" data-project-url="https://youtu.be/H4BPfgFGSfE" aria-label="Découvrir le projet : Stop motion Waitrose">
+          <img src="assets/stop-motion-waitrose.png" alt="Composition en stop motion avec des fruits autour du nom Waitrose formé de lettres découpées">
+          <span>Stop motion — Waitrose</span>
+        </button>
       </div>
     </div>
   </section>
 
+  <dialog class="project-dialog" aria-labelledby="project-dialog-title">
+    <button class="project-dialog-close" type="button" aria-label="Fermer la fenêtre">×</button>
+    <div class="project-dialog-media">
+      <img class="project-dialog-image" alt="">
+      <div class="project-dialog-gallery" role="group" aria-label="Images du projet" hidden></div>
+      <iframe class="project-dialog-video" title="" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen hidden></iframe>
+    </div>
+    <div class="project-dialog-copy">
+      <p class="page-kicker">Projet universitaire</p>
+      <h2 id="project-dialog-title"></h2>
+      <p class="project-dialog-description"></p>
+      <a class="video-link project-dialog-link" target="_blank" rel="noopener noreferrer" hidden><span class="project-dialog-link-label">Voir le projet</span> <span aria-hidden="true">↗</span></a>
+    </div>
+  </dialog>
+
+  <dialog class="gallery-lightbox project-image-lightbox" aria-label="Image agrandie">
+    <button type="button" class="gallery-lightbox-close">Fermer</button>
+    <img alt="">
+  </dialog>
+
   <section id="contact" aria-labelledby="contact-title">
     <div class="wrap contact-inner">
       <div>
-        <p class="category-kicker">On en parle ?</p>
         <h2 id="contact-title">Contact</h2>
         <p>Un projet, une question ou une envie de collaboration ? N'hésitez pas à me contacter.</p>
       </div>
@@ -208,8 +189,8 @@
 
 <footer>
   <div class="wrap" style="display:flex;justify-content:space-between;width:100%;">
-    <span class="footer-brand"><img src="assets/logo-dk.png" alt="">Dorian — MMI © <span id="year"></span></span>
-    <span>Fait avec soin</span>
+    <span class="footer-brand"><img src="assets/logo-dk.png" alt="">Dorian Khireddine © <span id="year"></span></span>
+    <span>Fait avec passion ?</span>
   </div>
 </footer>
 

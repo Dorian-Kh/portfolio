@@ -36,62 +36,83 @@
 <main>
   <section class="page-hero">
     <div class="wrap">
-      <p class="page-kicker">Portfolio / Créations personnelles</p>
       <h1 id="page-title">Projets perso<span class="hero-period">.</span></h1>
-      <p class="page-kicker">Des idées et expérimentations menées en dehors des projets universitaires.</p>
       <div class="page-rule" aria-hidden="true"></div>
     </div>
   </section>
 
-  <section aria-labelledby="projects-title">
+  <section aria-label="Créations personnelles">
     <div class="wrap">
-      <div class="section-head">
-        <h2 id="projects-title">Projets</h2>
-        <p class="sub">Créations personnelles</p>
+      <div class="project-category" aria-labelledby="associative-projects-title">
+        <div class="section-head">
+          <h2 id="associative-projects-title">Projets associatif</h2>
+          <p class="sub">Bénévole dans l'association IsleCo, je m'occupe régulièrement de réaliser sa communication et celles d'acteurs locaux en Dordogne.</p>
+        </div>
+        <div class="project-grid" aria-label="Projets associatifs">
+          <button class="project-card" type="button" data-project-title="La ferme de Marie et Jimmy" data-project-description="Réalisation d'un reportage pour un couple d'éleveurs prônant un mode d'élevage plus durable." data-project-video-id="vK2REdswBUQ" data-project-url="https://youtu.be/vK2REdswBUQ?si=DA6ZHFT-ekA_GxP6" aria-label="Découvrir le projet : La ferme de Marie et Jimmy">
+            <img src="https://img.youtube.com/vi/vK2REdswBUQ/hqdefault.jpg" alt="Vignette de la vidéo La ferme de Marie et Jimmy" loading="lazy">
+            <span>La ferme de Marie et Jimmy</span>
+          </button>
+          <button class="project-card" type="button" data-project-title="Bande-annonce — L’Attaque du Train de Neuvic" data-project-description="Bande-annonce d'un spectacle à la gare de Neuvic (24) réalisée pendant une représentation du spectacle &quot;L’Attaque du Train de Neuvic&quot; faisant écho à l'attaque d'un train transportant de l'argent pour le compte de l'armée allemande et interceptée en 1944 par des résistants." data-project-video-id="5YGcaSv2X-w" data-project-url="https://youtu.be/5YGcaSv2X-w?si=wFjOhZ_iWUbC1Ki9" aria-label="Découvrir le projet : L’Attaque du Train de Neuvic">
+            <img src="https://img.youtube.com/vi/5YGcaSv2X-w/hqdefault.jpg" alt="Vignette de la bande-annonce L’Attaque du Train de Neuvic" loading="lazy">
+            <span>L’Attaque du Train de Neuvic</span>
+          </button>
+          <button class="project-card" type="button" data-project-title="Reportage Le Cabas Mussidan — IsleCo" data-project-description="Reportage vidéo autour du Cabas Mussidan, épicerie locale et bio en Dordogne." data-project-video-id="QxZzTGVqKTQ" data-project-url="https://youtu.be/QxZzTGVqKTQ" aria-label="Découvrir le projet : Reportage Le Cabas Mussidan">
+            <img src="https://img.youtube.com/vi/QxZzTGVqKTQ/hqdefault.jpg" alt="Vignette du reportage Le Cabas Mussidan" loading="lazy">
+            <span>Reportage Le Cabas Mussidan</span>
+          </button>
+          <button class="project-card" type="button" data-project-title="Bar Exodus — Jeux en bois" data-project-description="J'ai pu réaliser une affiche et une vidéo pour la communication d'un barbecue visant à récolter des fonds pour la restauration d'un bar associatif dans le village de Beauronne." data-project-video-id="DiyD5OSmJe8" data-project-url="https://youtu.be/DiyD5OSmJe8" data-project-gallery="bar-exodus-gallery" aria-label="Découvrir le projet : Bar Exodus — Jeux en bois">
+            <img src="https://img.youtube.com/vi/DiyD5OSmJe8/hqdefault.jpg" alt="Vignette de la vidéo Bar Exodus — Jeux en bois" loading="lazy">
+            <span>Bar Exodus — Jeux en bois</span>
+          </button>
+        </div>
+        <template id="bar-exodus-gallery">
+          <figure class="project-dialog-gallery-item project-dialog-gallery-item--image-only">
+            <img src="assets/bar-exodus-ginger-beer.png" alt="Affiche Ginger Beer du Bar Exodus" loading="lazy">
+          </figure>
+        </template>
       </div>
-      <article class="project personal-project">
-        <span class="project-index">01</span>
-        <figure class="project-visual project-video">
-          <iframe
-            src="https://www.youtube.com/embed/vK2REdswBUQ"
-            title="La ferme de Marie et Jimmy"
-            loading="lazy"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </figure>
-        <div class="project-body">
-          <h3>La ferme de Marie et Jimmy</h3>
-          <p>Vidéo mise en ligne sur YouTube.</p>
-          <a class="video-link" href="https://youtu.be/vK2REdswBUQ?si=DA6ZHFT-ekA_GxP6" target="_blank" rel="noopener noreferrer">Voir sur YouTube <span aria-hidden="true">↗</span></a>
+      <div class="project-category" aria-labelledby="war-thunder-projects-title">
+        <div class="section-head">
+          <h2 id="war-thunder-projects-title">Trailers War Thunder</h2>
+          <p class="sub">En tant que membre d'une communauté sur le jeu War Thunder, je réalise des trailers afin d'annoncer des événements communautaires.</p>
         </div>
-      </article>
-      <article class="project personal-project">
-        <span class="project-index">02</span>
-        <figure class="project-visual project-video">
-          <iframe
-            src="https://www.youtube.com/embed/5YGcaSv2X-w"
-            title="Bande annonce - L'Attaque du Train de Neuvic"
-            loading="lazy"
-            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            referrerpolicy="strict-origin-when-cross-origin"
-            allowfullscreen>
-          </iframe>
-        </figure>
-        <div class="project-body">
-          <h3>Bande annonce - L'Attaque du Train de Neuvic</h3>
-          <p>Bande-annonce du projet vidéo L'Attaque du Train de Neuvic.</p>
-          <a class="video-link" href="https://youtu.be/5YGcaSv2X-w?si=wFjOhZ_iWUbC1Ki9" target="_blank" rel="noopener noreferrer">Voir sur YouTube <span aria-hidden="true">↗</span></a>
+        <div class="project-grid" aria-label="Trailers War Thunder">
+          <button class="project-card" type="button" data-project-title="Trailer événement Guerre de Corée — GFRIS &amp; Co" data-project-description="Trailer d’un événement Guerre de Corée pour GFRIS &amp; Co sur War Thunder." data-project-video-id="SXBFUI_Nglg" data-project-url="https://youtu.be/SXBFUI_Nglg" aria-label="Découvrir le projet : Trailer événement Guerre de Corée">
+            <img src="https://img.youtube.com/vi/SXBFUI_Nglg/hqdefault.jpg" alt="Vignette du trailer Guerre de Corée pour GFRIS et Co" loading="lazy">
+            <span>Trailer Guerre de Corée</span>
+          </button>
+          <button class="project-card" type="button" data-project-title="Trailer événement Guerre du Pacifique — GFRIS &amp; Co" data-project-description="Trailer d’un événement Guerre du Pacifique pour GFRIS &amp; Co sur War Thunder." data-project-video-id="N01oX9JC7s4" data-project-url="https://youtu.be/N01oX9JC7s4" aria-label="Découvrir le projet : Trailer événement Guerre du Pacifique">
+            <img src="https://img.youtube.com/vi/N01oX9JC7s4/hqdefault.jpg" alt="Vignette du trailer Guerre du Pacifique pour GFRIS et Co" loading="lazy">
+            <span>Trailer Guerre du Pacifique</span>
+          </button>
+          <button class="project-card" type="button" data-project-title="Événement Halloween — GFRIS &amp; Co — War Thunder" data-project-description="Trailer de l’événement Halloween de GFRIS &amp; Co sur War Thunder." data-project-video-id="H747U6Fxe54" data-project-url="https://youtu.be/H747U6Fxe54" aria-label="Découvrir le projet : Événement Halloween War Thunder">
+            <img src="https://img.youtube.com/vi/H747U6Fxe54/hqdefault.jpg" alt="Vignette de l’événement Halloween GFRIS et Co sur War Thunder" loading="lazy">
+            <span>Événement Halloween</span>
+          </button>
         </div>
-      </article>
+      </div>
     </div>
   </section>
+
+  <dialog class="project-dialog" aria-labelledby="project-dialog-title">
+    <button class="project-dialog-close" type="button" aria-label="Fermer la fenêtre">×</button>
+    <div class="project-dialog-media">
+      <img class="project-dialog-image" alt="">
+      <div class="project-dialog-gallery" role="group" aria-label="Images du projet" hidden></div>
+      <iframe class="project-dialog-video" title="" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen hidden></iframe>
+    </div>
+    <div class="project-dialog-copy">
+      <p class="page-kicker">Création personnelle</p>
+      <h2 id="project-dialog-title"></h2>
+      <p class="project-dialog-description"></p>
+      <a class="video-link project-dialog-link" target="_blank" rel="noopener noreferrer" hidden><span class="project-dialog-link-label">Voir sur YouTube</span> <span aria-hidden="true">↗</span></a>
+    </div>
+  </dialog>
 
   <section id="contact" aria-labelledby="contact-title">
     <div class="wrap contact-inner">
       <div>
-        <p class="category-kicker">On en parle ?</p>
         <h2 id="contact-title">Contact</h2>
         <p>Un projet, une question ou une envie de collaboration ? N'hésitez pas à me contacter.</p>
       </div>
@@ -111,8 +132,8 @@
 
 <footer>
   <div class="wrap" style="display:flex;justify-content:space-between;width:100%;">
-    <span class="footer-brand"><img src="assets/logo-dk.png" alt="">Dorian — MMI © <span id="year"></span></span>
-    <span>Fait avec soin</span>
+    <span class="footer-brand"><img src="assets/logo-dk.png" alt="">Dorian Khireddine © <span id="year"></span></span>
+    <span>Fait avec passion ?</span>
   </div>
 </footer>
 

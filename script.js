@@ -19,6 +19,121 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  const projectGrids = document.querySelectorAll('.project-grid');
+  const projectDialog = document.querySelector('.project-dialog');
+  const projectDialogTitle = projectDialog?.querySelector('#project-dialog-title');
+  const projectDialogDescription = projectDialog?.querySelector('.project-dialog-description');
+  const projectDialogImage = projectDialog?.querySelector('.project-dialog-image');
+  const projectDialogVideo = projectDialog?.querySelector('.project-dialog-video');
+  const projectDialogMedia = projectDialog?.querySelector('.project-dialog-media');
+  const projectDialogGallery = projectDialog?.querySelector('.project-dialog-gallery');
+  const projectDialogLink = projectDialog?.querySelector('.project-dialog-link');
+  const projectDialogLinkLabel = projectDialog?.querySelector('.project-dialog-link-label');
+  const projectDialogClose = projectDialog?.querySelector('.project-dialog-close');
+  if (
+    projectGrids.length
+    && projectDialog instanceof HTMLDialogElement
+    && projectDialogTitle
+    && projectDialogDescription
+    && projectDialogImage instanceof HTMLImageElement
+    && projectDialogVideo instanceof HTMLIFrameElement
+    && projectDialogClose
+  ) {
+    projectGrids.forEach(grid => {
+      grid.addEventListener('click', event => {
+        if (!(event.target instanceof Element)) return;
+        const card = event.target.closest('.project-card');
+        if (!card || !grid.contains(card)) return;
+
+        const image = card.querySelector('img');
+        const videoId = card.dataset.projectVideoId;
+        const hasVideo = Boolean(videoId && /^[A-Za-z0-9_-]+$/.test(videoId));
+        const galleryTemplate = card.dataset.projectGallery
+          ? document.getElementById(card.dataset.projectGallery)
+          : null;
+        const galleryContent = galleryTemplate instanceof HTMLTemplateElement
+          ? galleryTemplate.content.cloneNode(true)
+          : null;
+        const hasGallery = Boolean(projectDialogGallery && galleryContent?.querySelector('img'));
+        projectDialogTitle.textContent = card.dataset.projectTitle || '';
+        projectDialogDescription.textContent = card.dataset.projectDescription || '';
+        if (projectDialogGallery) {
+          projectDialogGallery.replaceChildren();
+          projectDialogGallery.hidden = !hasGallery;
+          if (hasGallery && galleryContent) projectDialogGallery.append(galleryContent);
+        }
+        projectDialogMedia?.classList.toggle('has-gallery', hasGallery);
+        projectDialog.classList.toggle('has-project-gallery', hasGallery);
+        projectDialogImage.hidden = hasVideo || hasGallery;
+        projectDialogVideo.hidden = !hasVideo;
+        if (hasVideo) {
+          projectDialogVideo.title = projectDialogTitle.textContent;
+          projectDialogVideo.src = `https://www.youtube.com/embed/${videoId}?autoplay=1`;
+        } else if (!hasGallery && image) {
+          projectDialogImage.src = image.currentSrc || image.src;
+          projectDialogImage.alt = image.alt;
+        }
+        if (projectDialogLink instanceof HTMLAnchorElement) {
+          const projectUrl = card.dataset.projectUrl;
+          projectDialogLink.hidden = !projectUrl;
+          if (projectUrl) {
+            projectDialogLink.href = projectUrl;
+            if (projectDialogLinkLabel) {
+              projectDialogLinkLabel.textContent = card.dataset.projectLinkLabel
+                || (videoId ? 'Voir sur YouTube' : 'Voir le projet');
+            }
+          }
+        }
+        projectDialog.showModal();
+        document.body.classList.add('project-dialog-open');
+      });
+    });
+    const closeProjectDialog = () => {
+      projectDialog.close();
+      document.body.classList.remove('project-dialog-open');
+    };
+    projectDialogClose.addEventListener('click', closeProjectDialog);
+    projectDialog.addEventListener('click', event => {
+      if (event.target === projectDialog) closeProjectDialog();
+    });
+    projectDialog.addEventListener('cancel', () => document.body.classList.remove('project-dialog-open'));
+    projectDialog.addEventListener('close', () => {
+      document.body.classList.remove('project-dialog-open');
+      projectDialogVideo.removeAttribute('src');
+      if (projectDialogGallery) {
+        projectDialogGallery.replaceChildren();
+        projectDialogGallery.hidden = true;
+      }
+      projectDialogMedia?.classList.remove('has-gallery');
+      projectDialog.classList.remove('has-project-gallery');
+    });
+  }
+
+  const projectImageLightbox = document.querySelector('.project-image-lightbox');
+  const projectImageLightboxImage = projectImageLightbox?.querySelector('img');
+  const projectImageLightboxClose = projectImageLightbox?.querySelector('.gallery-lightbox-close');
+  if (
+    projectDialogGallery
+    && projectImageLightbox instanceof HTMLDialogElement
+    && projectImageLightboxImage instanceof HTMLImageElement
+    && projectImageLightboxClose
+  ) {
+    projectDialogGallery.addEventListener('click', event => {
+      if (!(event.target instanceof Element)) return;
+      const button = event.target.closest('.gallery-image-button');
+      if (!button || !projectDialogGallery.contains(button)) return;
+      const image = button.querySelector('img');
+      if (!image) return;
+      projectImageLightboxImage.src = image.currentSrc || image.src;
+      projectImageLightboxImage.alt = image.alt;
+      projectImageLightbox.showModal();
+    });
+    projectImageLightboxClose.addEventListener('click', () => projectImageLightbox.close());
+    projectImageLightbox.addEventListener('click', event => {
+      if (event.target === projectImageLightbox) projectImageLightbox.close();
+    });
+  }
+
   const galleryGrid = document.querySelector('.gallery-grid');
   const galleryLightbox = document.querySelector('.gallery-lightbox');
   const galleryLightboxImage = galleryLightbox?.querySelector('img');
